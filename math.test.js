@@ -1,5 +1,5 @@
-const subtraction=require('./math');
+const addition=require('./math');
 
-test('checking subtraction function', () => {
-  expect(subtraction(10, 2)).toBe(8);
+test('checking addition function', () => {
+  expect(addition(10, 2)).toBe(12);
 });

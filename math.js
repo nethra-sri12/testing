@@ -1,5 +1,5 @@
 // Testing GitHub push
-function subtraction(a,b){
+function addition(a,b){
     return a-b;
 }
-module.exports=subtraction
+module.exports=addition
